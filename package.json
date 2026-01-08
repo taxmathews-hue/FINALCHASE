@@ -1,0 +1,12 @@
+{
+  "name": "chased-ecommerce",
+  "version": "1.0.0",
+  "description": "Premium e-commerce platform for boots and bags",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "start": "python -m http.server 8000"
+  },
+  "keywords": ["ecommerce", "fashion", "boots", "bags"],
+  "author": "",
+  "license": "MIT"
+}
