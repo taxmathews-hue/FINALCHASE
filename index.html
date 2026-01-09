@@ -3,13 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CHASED | Premium Boots & Bags</title>
+    <title>CHASED | Premium Luxury Footwear & Bags</title>
     <link rel="stylesheet" href="style.css">
-    <!-- Font Awesome for minimalist icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts: Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -17,58 +13,168 @@
         <!-- Sidebar -->
         <aside class="sidebar">
             <div class="sidebar-logo">
-                <i class="fas fa-diamond"></i>
-                <h2 style="color: white; font-weight: 800; letter-spacing: 2px;">CHASED</h2>
+                <div class="logo-box">C</div>
             </div>
             
             <nav class="nav-links">
-                <div class="nav-item" id="nav-buy">
-                    <h1>Buy</h1>
+                <div class="nav-item active" data-target="home">
+                    <i class="fas fa-user"></i>
+                    <span>Profile</span>
                 </div>
-                <div class="nav-item" id="nav-sell">
-                    <h1>Sell</h1>
-                    <button class="btn-negotiate">Price Negotiator</button>
+                <div class="nav-item" data-target="buy">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span>Buy</span>
                 </div>
-                <div class="nav-item" id="nav-refund">
-                    <h1>Refund</h1>
+                <div class="nav-item" data-target="sell">
+                    <i class="fas fa-tags"></i>
+                    <span>Sell</span>
+                </div>
+                <div class="nav-item" data-target="catalog">
+                    <i class="fas fa-th-large"></i>
+                    <span>Catalog</span>
+                </div>
+                <div class="nav-item" data-target="wishlist">
+                    <i class="fas fa-heart"></i>
+                    <span>Wishlist</span>
                 </div>
             </nav>
-
-            <div style="margin-top: auto; padding-bottom: 20px;">
-                <div class="nav-item" id="auth-trigger" style="margin-bottom: 0;">
-                    <h2 style="color: white; cursor: pointer;">Login</h2>
-                </div>
-            </div>
         </aside>
 
         <!-- Main Content -->
         <main class="main-content">
+            <!-- Header -->
             <header>
-                <div class="brand-name">CHASED</div>
-                <div class="header-actions" style="display: flex; gap: 20px; align-items: center; color: var(--bg-sidebar);">
-                    <i class="fas fa-search" style="cursor: pointer;"></i>
-                    <i class="fas fa-heart" id="wishlist-btn" style="cursor: pointer;"></i>
-                    <i class="fas fa-shopping-bag" id="cart-btn" style="cursor: pointer;"></i>
+                <div class="brand-text">CHASED</div>
+                <div class="header-right">
+                    <nav class="top-nav">
+                        <a href="#" class="nav-trigger" data-target="home">Home</a>
+                        <a href="#">Help</a>
+                        <a href="#">Contact</a>
+                    </nav>
+                    <div class="search-trigger">
+                        <i class="fas fa-search"></i>
+                    </div>
                 </div>
             </header>
 
-            <div class="product-grid" id="product-grid">
-                <!-- Products will be injected by script.js -->
+            <!-- Home Section (Hero) -->
+            <section id="home" class="view-section active">
+                <div class="hero-content">
+                    <h1 class="hero-title">Welcome to CHASED</h1>
+                    <p class="hero-subtitle">chase the ideal beauty</p>
+                    <p class="hero-description">
+                        Discover premium boots and bags crafted for the modern woman.<br>
+                        Explore our exclusive collection of luxury footwear and accessories.
+                    </p>
+                    <div class="hero-btns">
+                        <button class="btn btn-primary nav-trigger" data-target="buy">Shop Now</button>
+                        <button class="btn btn-secondary">Start Selling</button>
+                    </div>
+
+                    <div class="features-container">
+                        <div class="feature-card">
+                            <i class="fas fa-truck"></i>
+                            <h3>Free Shipping</h3>
+                            <p>On orders over £50</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-shield-alt"></i>
+                            <h3>Secure Payment</h3>
+                            <p>100% protected transactions</p>
+                        </div>
+                        <div class="feature-card">
+                            <i class="fas fa-undo"></i>
+                            <h3>Easy Returns</h3>
+                            <p>30-day return policy</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Buy Section (Categories) -->
+            <section id="buy" class="view-section">
+                <div class="category-page">
+                    <h1 class="hero-title">Elevate Your Style</h1>
+                    <p class="hero-subtitle">chase the ideal beauty</p>
+                    
+                    <nav class="category-nav">
+                        <a href="#" class="cat-link" data-cat="dresses">Dresses</a>
+                        <a href="#" class="cat-link active" data-cat="footwear">Footwear</a>
+                        <a href="#" class="cat-link" data-cat="tops">Tops</a>
+                        <a href="#" class="cat-link" data-cat="jewelry">Jewelry</a>
+                        <a href="#" class="cat-link" data-cat="pants">Pants</a>
+                    </nav>
+
+                    <div class="cat-help">
+                        <i class="fas fa-arrow-up"></i>
+                        <h2>Select a Category</h2>
+                        <p class="hero-description">Click on one of the categories above to browse our collection</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Catalog Section -->
+            <section id="catalog" class="view-section">
+                <h1 class="hero-title" style="text-align: center; margin-bottom: 40px;">Product Catalog</h1>
+                <div class="product-grid" id="product-grid">
+                    <!-- Products stay here -->
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="footer-main">
+                <div class="footer-col">
+                    <h4>CHASED</h4>
+                    <p>Luxury defined by simplicity. We bring you the finest collection of boots and bags crafted for the UK market.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Shop Catalog</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Contact Help</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <div class="newsletter-box">
+                        <p>Join our style community for exclusive updates.</p>
+                        <input type="email" placeholder="Email Address">
+                        <button>SUBSCRIBE</button>
+                    </div>
+                </div>
+            </footer>
+            <div class="footer-bottom">
+                © 2026 CHASED Luxury Ltd. All rights reserved.
             </div>
         </main>
+
+        <!-- Floating Cart -->
+        <div class="cart-floating" id="cart-btn">
+            <i class="fas fa-shopping-cart"></i>
+            <div class="cart-badge" id="cart-count">0</div>
+        </div>
     </div>
 
-    <!-- Auth Modal -->
+    <!-- Auth Modal (Kept for functionality) -->
     <div class="overlay" id="auth-overlay">
         <div class="auth-modal">
-            <h1 style="margin-bottom: 20px;">Access Chased</h1>
-            <p style="margin-bottom: 40px; color: #636e72;">Secure Authentication & Authorization</p>
-            <div style="display: flex; flex-direction: column; gap: 15px;">
-                <input type="text" placeholder="Email" style="padding: 15px; border-radius: 10px; border: 1px solid #ddd;">
-                <input type="password" placeholder="Password" style="padding: 15px; border-radius: 10px; border: 1px solid #ddd;">
-                <button style="background: var(--bg-sidebar); color: white; padding: 15px; border-radius: 10px; border: none; font-weight: 700; cursor: pointer; margin-top: 10px;">Login</button>
-            </div>
-            <p style="margin-top: 20px; text-align: center; font-size: 0.9rem;">Close</p>
+            <h1>Access Chased</h1>
+            <p style="margin-bottom: 20px;">Secure Authentication</p>
+            <input type="text" placeholder="Email" style="width: 100%; padding: 12px; margin-bottom: 10px;">
+            <input type="password" placeholder="Password" style="width: 100%; padding: 12px; margin-bottom: 20px;">
+            <button class="btn btn-primary" style="width: 100%;">Login</button>
+            <p id="close-auth" style="margin-top: 15px; cursor: pointer; text-align: center;">Close</p>
         </div>
     </div>
 

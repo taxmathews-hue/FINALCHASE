@@ -3,3 +3,5 @@ node_modules/
 *.log
 .env
 .vscode/
+.vercel
+.env*.local
